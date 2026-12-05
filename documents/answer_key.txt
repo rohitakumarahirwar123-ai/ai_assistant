@@ -1,0 +1,25 @@
+Expected top results (use this AFTER you try the queries yourself)
+
+1  -> doc03_java_language
+2  -> doc02_python_snake
+3  -> doc04_java_island
+4  -> doc05_apple_fruit
+5  -> doc06_apple_company
+6  -> doc07_what_is_rag
+7  -> doc08_what_are_embeddings
+8  -> doc10_chunking_strategies
+9  -> doc09_similarity_metrics
+10 -> doc11_vector_databases (FAISS)
+11 -> doc12_monsoon_in_india
+12 -> doc14_sleep_and_health
+13 -> doc15_black_holes
+14 -> doc03 and doc04 both score high: the query has no context to disambiguate.
+15 -> doc05 and doc06 both score high: same reason.
+16 -> No relevant doc exists. Top score will be low. Notice what similarity score
+      a "no match" gets; this is how you learn to set a score threshold so your
+      RAG system can say "I don't know" instead of answering from junk.
+
+Things to experiment with:
+- Compare cosine similarity scores for queries 1 vs 14.
+- Change chunk size (try merging docs 7-11 into one big file) and see retrieval degrade.
+- Try different embedding models (all-MiniLM-L6-v2 vs bge-small) and compare rankings.

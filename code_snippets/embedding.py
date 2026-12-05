@@ -9,10 +9,20 @@ client  = OpenAI(
     api_key = os.getenv("API_KEY")
 )
 
-response = client.embeddings.create(
-    model = os.getenv("EMBEDDING_MODEL"),
-    input = "I am good boy"
-    
-)
 
-print(len(response.data[0].embedding))
+
+def get_embeeding(query):
+    response = client.embeddings.create(
+    model = os.getenv("EMBEDDING_MODEL"),
+    input = query
+    
+    
+     )
+    
+    result =  response.data[0].embedding
+    return result
+    
+text = "rohit is good boy "
+
+get_embeeding(text)
+    

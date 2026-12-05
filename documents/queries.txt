@@ -1,0 +1,18 @@
+Try these queries against your embedded corpus. Before checking answer_key.txt, write down which document YOU expect to be top-ranked and why.
+
+1. Which language runs on a virtual machine and is used for Android apps?
+2. How do large snakes kill their prey?
+3. Where is Jakarta and what volcanoes are nearby?
+4. Which fruit varieties are good for baking?
+5. Who founded the company that makes the iPhone?
+6. How can I reduce hallucinations in an LLM?
+7. Why do "forgot my login" and "reset password" count as similar?
+8. How big should text chunks be?
+9. Which metric ignores vector length?
+10. What is a good local tool to practice vector search?
+11. When does heavy rain arrive in Madhya Pradesh?
+12. Why do students who sleep well remember more?
+13. How do astronomers find things they cannot see?
+14. Tell me about Java.            <-- ambiguous! what do you get?
+15. Tell me about Apple.          <-- ambiguous! what do you get?
+16. Who won the 2022 cricket world cup?   <-- NOT in corpus. What does your system do?
